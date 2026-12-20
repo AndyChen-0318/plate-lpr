@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+outputs/cli_plate_demo.*
+outputs/ctc_demo_ev_strip.png
+outputs/ctc_demo_payload.json
